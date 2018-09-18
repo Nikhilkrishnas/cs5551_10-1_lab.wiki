@@ -30,11 +30,17 @@ Welcome to the cs5551_team-10-1_lab wiki!
 * User can login using their gmail id's.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/a45140969ba1088317b76e02709f105301e9859a/lab1/lg.png)
 
+* Code:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/b9efef849f21f42da7828c066d29a4608ecf1bca/lab1/Screenshot%20(58).png)
+
 ## REGISTRATION PAGE:
 
 * The registration page consists of text fields in which a new user should fill them with their first and last names, create a username for themselves. A password must be entered and then confirm it to get registered.
 * User information used in the login and register pages will be stored in the local storage.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/a45140969ba1088317b76e02709f105301e9859a/lab1/reg.png)
+
+* Code
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/b9efef849f21f42da7828c066d29a4608ecf1bca/lab1/Screenshot%20(55).png)
 
 ## HOME PAGE:
 
@@ -42,6 +48,11 @@ Welcome to the cs5551_team-10-1_lab wiki!
 * It displays the sign out option for the user.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/a45140969ba1088317b76e02709f105301e9859a/lab1/in.png)
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/a45140969ba1088317b76e02709f105301e9859a/lab1/op.png)
+
+* Code:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/f75331fd425d7f718f6b1d34fe49bb73ee92a523/lab1/Screenshot%20(213).png)
+https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/f75331fd425d7f718f6b1d34fe49bb73ee92a523/lab1/Screenshot%20(214).png
+
 
 ## ABOUT PAGE:
 
