@@ -51,7 +51,7 @@ Welcome to the cs5551_team-10-1_lab wiki!
 
 * Code:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/f75331fd425d7f718f6b1d34fe49bb73ee92a523/lab1/Screenshot%20(213).png)
-https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/f75331fd425d7f718f6b1d34fe49bb73ee92a523/lab1/Screenshot%20(214).png
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/f75331fd425d7f718f6b1d34fe49bb73ee92a523/lab1/Screenshot%20(214).png)
 
 
 ## ABOUT PAGE:
