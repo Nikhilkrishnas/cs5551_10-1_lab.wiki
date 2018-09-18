@@ -27,11 +27,11 @@ Welcome to the cs5551_team-10-1_lab wiki!
 
 * The login page consists of two text fields to enter the username and password. 
 * User can login using their facebook id's.
-* User can login usin their gmail id's.
+* User can login using their gmail id's.
 
 ## REGISTRATION PAGE:
 
-* The registration page consists of text fields in which the user should fill them with their first and last names, create a username for themselves. A password must be entered and then confirm it to get registered.
+* The registration page consists of text fields in which a new user should fill them with their first and last names, create a username for themselves. A password must be entered and then confirm it to get registered.
 * User information used in the login and register pages will be stored in the local storage.
 
 ## HOME PAGE:
@@ -47,5 +47,18 @@ Welcome to the cs5551_team-10-1_lab wiki!
 
 * The contact page displays the contact information of the lab team members.
 
-   
+## ZENHUB:
+
+* Five issues were been created and assigned to the team members.
+
+## JSLINT:
+
+* To find the proximity of the code using jslint.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/bf4c6e332f9e0309a4b097a1acde661cb745300b/lab1/Screenshot%20(202).png)
+
+
+## CREATELY TOOL
+
+* To draw a class diagram for the school library system.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/f85be0877cb2e20e5dd94a12ba47b34ea2480c53/lab1/School%20Library%20System%20(1).jpg)
 
