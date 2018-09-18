@@ -50,6 +50,9 @@ Welcome to the cs5551_team-10-1_lab wiki!
 ## ZENHUB:
 
 * Five issues were been created and assigned to the team members.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/fd0c15d167bb51ab2a1c76acc2d9ca3417907521/lab1/issueslab1.png)
+* Contributions done by the team members.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/fd0c15d167bb51ab2a1c76acc2d9ca3417907521/lab1/graphlab1.png)
 
 ## JSLINT:
 
