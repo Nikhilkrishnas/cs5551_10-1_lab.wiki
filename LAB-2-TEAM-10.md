@@ -39,3 +39,13 @@
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2Registration%20Code.png)
 # Output for the registration page-:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20registration%20output%20android.jpg)
+
+## HOME PAGE
+*  The homepage consists of a scan option in which we can scan the food item and the code recognizes the data and gives the result.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Camresult.png)
+*  The output will appear as shown below-:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20scanned%20output%20android.jpg)
+* We use the firebase url and key in the code to store the data.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Firebase%20URLandKey.png)
+* When we scan the image, this following code takes it to the api and does the image referencing.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Req%20API%20and%20Key.png)
