@@ -51,3 +51,28 @@
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Firebase%20URLandKey.png)
 * When we scan the image, this following code takes it to the api and does the image referencing.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Req%20API%20and%20Key.png)
+
+## PART-2 (IONIC APPLICATION)
+* This application has two features- 
+1. Video search using the youtube api.
+2. Gender detection using azure face api.
+
+# Youtube api
+* Youtube api gets the results of the videos for the searched terms.
+* Code snippets:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Video%20search%20working.png)
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Videosearch%20.png)
+* Outputs: 
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20youtube%20video%20search%20output%20ionic.jpg)
+
+# Gender Detection api
+* Gender detection api uses azure api and gets us the gender of the person in the image.
+* Code Snippets:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20genderdet%20working.png)
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Genderdet%20page%20code.png)
+* Outputs:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20gender%20output%20ionic.jpg)
+
+Youtube Video Link 
+
+Github Code Link - https://github.com/Nikhilkrishnas/cs5551_10-1_lab/tree/master/lab2
