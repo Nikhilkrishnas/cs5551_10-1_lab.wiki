@@ -27,16 +27,20 @@
 
 ## LOGIN PAGE
 *  The login page consists of two text input fields for the username and password. We use the firebase to store and retrieve the user details.
+
 # Code for the login page-:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Login%20Code.png)
+
 # Output for the login page-:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20login%20page%20output%20android.jpg)
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20loginpage%20output%20android.jpg)
 
 ## REGISTRATON PAGE
 * The registration page consists of the text input fields for the user's details and stores it in the firebase.
+
 # Code for the registration page-:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2Registration%20Code.png)
+
 # Output for the registration page-:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20registration%20output%20android.jpg)
 
@@ -58,21 +62,29 @@
 2. Gender detection using azure face api.
 
 # Youtube api
+
 * Youtube api gets the results of the videos for the searched terms.
+
 * Code snippets:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Video%20search%20working.png)
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Videosearch%20.png)
+
 * Outputs: 
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20youtube%20video%20search%20output%20ionic.jpg)
 
 # Gender Detection api
+
 * Gender detection api uses azure api and gets us the gender of the person in the image.
+
 * Code Snippets:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20genderdet%20working.png)
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Genderdet%20page%20code.png)
+
 * Outputs:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20gender%20output%20ionic.jpg)
 
-Youtube Video Link 
+
+Youtube Video Link - https://www.youtube.com/playlist?list=PLCPM60HySG_vF4yLUjuy5u_xDXQX4ykmX
+
 
 Github Code Link - https://github.com/Nikhilkrishnas/cs5551_10-1_lab/tree/master/lab2
