@@ -12,4 +12,30 @@
    TEAM NUMBER: 10-1
 
 ## OBJECTIVE
+# PART-1
+* To create an android application with 
+1. Login and registration pages with sign up and login activities using firebase as cloud service.
+2. In the homepage, we use 
+3. Use the phone camera to scan the food item.
+# PART-2
+* To create an ionic application having
+1. A main page with youtube api.
+2. We use cordova plugins for youtube video player for the youtube and the camera plugin for the face recognition. 
 
+
+## PART-1 (ANDROID APPLICATION)
+
+## LOGIN PAGE
+*  The login page consists of two text input fields for the username and password. We use the firebase to store and retrieve the user details.
+# Code for the login page-:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Login%20Code.png)
+# Output for the login page-:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20login%20page%20output%20android.jpg)
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20loginpage%20output%20android.jpg)
+
+## REGISTRATON PAGE
+* The registration page consists of the text input fields for the user's details and stores it in the firebase.
+# Code for the registration page-:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2Registration%20Code.png)
+# Output for the registration page-:
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20registration%20output%20android.jpg)
