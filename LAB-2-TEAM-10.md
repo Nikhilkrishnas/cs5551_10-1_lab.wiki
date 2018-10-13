@@ -43,6 +43,8 @@
 ## HOME PAGE
 *  The homepage consists of a scan option in which we can scan the food item and the code recognizes the data and gives the result.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/Lab2%20Camresult.png)
+*  The homepage consists of scan button and logout option.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20homepage%20output%20android.jpg) 
 *  The output will appear as shown below-:
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab2%20ase%20scanned%20output%20android.jpg)
 * We use the firebase url and key in the code to store the data.
