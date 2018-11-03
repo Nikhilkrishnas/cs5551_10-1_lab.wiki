@@ -108,6 +108,7 @@ When we provide a username and password in the Sign in page, It is sent to the d
 By providing the details such as username, password, email id and hitting the sign up button we are sending the details o the server and the server stores this received data as a new user.
 
 CODE: 
+
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(99).png)
 
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(105).png)
