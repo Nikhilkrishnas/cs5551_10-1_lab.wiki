@@ -52,13 +52,16 @@ In this the user is going to provide his details i.e. username, password, email 
 ### • ChatPage
 This page has a chat window where we can send messages to users and other users can send messages to us. It is a basic layout where when we type the message and hit send, It displays the message we have sent along with the user name. It also notifies us if any user is typing the message.
 
-### Code for chat Page
+# Code for chat Page
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/chat.js%20code%20lab3.png)
 
 * We have message and handle where handle is the username and it is stored in the local storage.
 * All the users who are connected can view the chat and can type messages that are broadcasted.
 
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/chat.html%20code%20lab3.png)
+
+# Layout of Chat Page.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(94).png)
 
 * The chat page appears after user completes a successful login.
 
@@ -79,7 +82,51 @@ This page has a chat window where we can send messages to users and other users 
 
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/krishnamsgsenthi%20outputpage%20lab3.png)
 
-* The above two images shows us the messages typed and broadcasted by user2(krishna)
+* The above two images shows us the messages typed and broadcasted by user2(krishna).
+
+## MongoDB
+
+• We creating a Mongodb using mlab.
+• In the mlab we are creating a database with the name lab3
+• We are linking the code with url provided after creating the database
+• We are controlling the login and register activities from this database
+
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(97).png)
+
+Database Created.
+
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(98).png)
+
+*Connecting the database with the application.
+*All the data is being stored in the form of JSON format. The database has an owner which provides the authentication to the database. The data which is sent from signup page is being stored.
+
+# CRUD operations
+
+• Signing In
+When we provide a username and password in the Sign in page, It is sent to the database with POST method and the credentials are authenticated with the data base. If the authentication is successful we will be logged in and sent to the chat window.
+• Signing Up
+By providing the details such as username, password, email id and hitting the sign up button we are sending the details o the server and the server stores this received data as a new user.
+
+CODE: 
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(99).png)
+
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(105).png)
+
+## Node module
+
+• We are using a socket.io Module to implement chatting among the user
+• Setting up the connection
+
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(100).png)
+
+• Implementation
+
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_lab/blob/master/lab3/Screenshot%20(106).png)
+
+The above code is used in the chat window where users can chat among themselves and the messages are displayed.
+
+Youtube Video Link- https://www.youtube.com/playlist?list=PLCPM60HySG_v5DidYftkYeFSdDad2r1nc
+
 
 
 
